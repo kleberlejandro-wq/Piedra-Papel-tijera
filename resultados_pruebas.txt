@@ -1,0 +1,9 @@
+test_consola (test_juego.TestJuego.test_consola) ... ok
+test_invalida (test_juego.TestJuego.test_invalida) ... ok
+test_marcador_inmutable (test_juego.TestJuego.test_marcador_inmutable) ... ok
+test_nueve_combinaciones (test_juego.TestJuego.test_nueve_combinaciones) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
